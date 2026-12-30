@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D design | Eriba</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar sticky-top navbar-adelina py-3">
+    <div class="container">
+      <a class="navbar-brand font-serif fs-2 fst-italic text-terracotta" href="index.html">Eriba</a>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="nav-link" href="index.html#Services">Back</a>
+        <a class="nav-link" href="illustration.html">Digital illustration</a>
+        <a class="nav-link" href="3d.html">3D modelling</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h1 class="display-4">2D design</h1>
+    <p class="text-muted-stone mb-5">Character sheets, stickers and badges. Select a piece to see it in full.</p>
+
+    <div class="gallery">
+      <figure class="piece">
+        <button type="button" data-full="images/bear-character-colour-sheet.jpg" data-title="Bear Character Sheet (Colour)"><img src="images/bear-character-colour-sheet.jpg" alt="Bear Character Sheet (Colour)" loading="lazy"></button>
+        <figcaption>Bear Character Sheet (Colour)</figcaption>
+      </figure>
+
+      <figure class="piece">
+        <button type="button" data-full="images/starlit-harvest.jpg" data-title="Starlit Harvest"><img src="images/starlit-harvest.jpg" alt="Starlit Harvest" loading="lazy"></button>
+        <figcaption>Starlit Harvest</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/living-dead-girl-badge.jpg" data-title="Living Dead Girl Badge"><img src="images/living-dead-girl-badge.jpg" alt="Living Dead Girl Badge" loading="lazy"></button>
+        <figcaption>Living Dead Girl Badge</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/punk-bunny-sticker.jpg" data-title="Punk Bunny Sticker"><img src="images/punk-bunny-sticker.jpg" alt="Punk Bunny Sticker" loading="lazy"></button>
+        <figcaption>Punk Bunny Sticker</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/silver-fox-character-reference.png" data-title="Silver Fox Reference"><img src="images/silver-fox-character-reference.png" alt="Silver Fox Reference" loading="lazy"></button>
+        <figcaption>Silver Fox Reference</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/pink-character-poster.jpg" data-title="Character Poster"><img src="images/pink-character-poster.jpg" alt="Character Poster" loading="lazy"></button>
+        <figcaption>Character Poster</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/purple-cat-character.jpg" data-title="Purple Cat Character"><img src="images/purple-cat-character.jpg" alt="Purple Cat Character" loading="lazy"></button>
+        <figcaption>Purple Cat Character</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/bunny-character.jpg" data-title="Bunny Character"><img src="images/bunny-character.jpg" alt="Bunny Character" loading="lazy"></button>
+        <figcaption>Bunny Character</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/punk-bunny-sticker-sheet.jpg" data-title="Punk Bunny Sticker Sheet"><img src="images/punk-bunny-sticker-sheet.jpg" alt="Punk Bunny Sticker Sheet" loading="lazy"></button>
+        <figcaption>Punk Bunny Sticker Sheet</figcaption>
+      </figure>
+    </div>
+     <div class="text-center py-5 mt-4 border-top border-editorial">
+      <p class="eyebrow-label mb-2">Have an idea?</p>
+      <h2 class="display-6 mb-4">Let's work together.</h2>
+     <a href="index.html#Contact" class="btn btn-charcoal py-2 px-3">Start a project</a>
+    </div>
+  </main>
+
+  <dialog id="viewer" aria-label="Enlarged artwork">
+    <form method="dialog"><button class="btn btn-charcoal">Close</button></form>
+    <img src="data:," alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

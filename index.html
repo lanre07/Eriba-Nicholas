@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Eriba</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-md sticky-top navbar-adelina py-3">
+    <div class="container">
+      <a class="navbar-brand font-serif fs-2 text-dark" href="#Home">
+        <span class="fst-italic text-terracotta">Eriba</span>
+      </a>
+
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-md-4 my-3 my-md-0">
+          <li class="nav-item"><a class="nav-link" href="#Home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#About">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Projects">projects</a></li>
+       
+        
+        </ul>
+        <a href="#Contact" class="btn btn-outline-editorial py-2 px-4">Inquire</a>
+      </div>
+    </div>
+  </nav>
+  
+
+   <section id="Home" class="hero-section">
+  <div class="container p-3">
+    <div class="row py-4 align-items-center justify-content-between pt-4 g-4">
+
+      <!-- Left Column -->
+      <div class="col-12 col-md-6 py-4">
+
+        <div class="d-inline-flex align-items-center gap-2 eyebrow-label text-muted-stone mb-3">
+          <span class="rounded-circle d-inline-block" style="width:8px; height:8px; background:#B87A62;"></span>
+          <span>2D Illustration &amp; 3D Spatial Art Direction</span>
+        </div>
+
+        <h1 class="fw-bold lh-1.1 py-3" style="font-size: 3rem;">
+          Bringing Ideas to Life Through <span class="fst-italic" style="color:#B87A62;">Creative Design.</span>
+        </h1>
+
+        <p class="fs-5 lh-1.1 py-3">
+          We create stunning 2D and 3D designs that transform ideas into visually engaging experiences.
+        </p>
+
+        <div class="d-flex align-items-start flex-wrap gap-2 mb-5 flex-column flex-lg-row">
+          <a href="#Projects" class="btn btn-charcoal">
+            Explore our work
+          </a>
+
+          <a href="#Contact" class="btn btn-outline-editorial">
+            Get in touch
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Right Interactive 3D Viewport (No Background) -->
+      <div class="col-12 col-md-6 col-lg-5">
+        <div class="hero-3d-stage" style="aspect-ratio: 4 / 5;">
+          <canvas id="hero3dCanvas" class="canvas-grab"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    
+<section id="About">
+
+  <div class="container">
+
+    <h2 class="display-6 border-top py-4 section-heading">
+      About
+      <span class="fst-italic text-terracotta">Eriba</span>
+    </h2>
+
+    <div class="row g-4 align-items-stretch">
+
+      <!-- LEFT COLUMN -->
+      <div class="col-12 col-md-6">
+
+        <div class="py-4 p-lg-5 h-100"
+          style="background-color: #F2EFE9;">
+
+          <h2>I am Eriba Nicholas Paul</h2>
+
+          <p style="font-size: 1.2rem;">
+            A creative design studio passionate about
+            transforming ideas into visually compelling
+            designs. We specialize in 2D graphics and 3D
+            visualization, creating designs that communicate
+            ideas, capture attention and bring imagination
+            to life.
+          </p>
+
+          <div class="row pt-4">
+
+            <div class="col-6">
+              <p class="font-serif fs-2 mb-0">03+</p>
+              <small class="text-uppercase text-muted-stone">
+                Years of experience
+              </small>
+            </div>
+
+            <div class="col-6">
+              <p class="font-serif fs-2 mb-0">2D/3D</p>
+              <small class="text-uppercase text-muted-stone">
+                Creative design
+              </small>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- RIGHT COLUMN -->
+      <div class="col-12 col-md-6">
+
+        <div class="h-100 stage-box py-4 d-flex flex-column justify-content-between">
+
+          <img
+            src="images/eriba-ceo-2d-portrait.jpg"
+            alt="Portrait of Eriba Nicholas, CEO and creative director"
+            class="w-100"
+            style="height: 290px; object-fit: cover; object-position: center 22%; border-radius: 12px;"
+          >
+
+          <div class="pt-3 d-flex justify-content-between align-items-center">
+
+            <span class="font-serif fs-4">
+              Eriba Nicholas
+            </span>
+
+            <span class="eyebrow-label mb-0"
+              style="font-size: 0.65rem;">
+              CEO
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  </section>
+
+  <section id="Services">
+    <div class="container">
+        <h3 class="display-6 py-3 section-heading"> What I Do </h3>
+      <div class="row g-4 align-items-stretch">
+    
+         <div class="col-12 col-md-6 ">
+          <div class="py-4 p-lg-5 h-100"
+          style="background-color: #F2EFE9;">
+              <i class="fa-solid fa-cube"></i>
+              <h4>3D Modelling & Design</h4>
+              <p>Transforming concepts into detailed three-dimensional objects 
+                through modelling, shaping and rendering.</p>
+               <a href="3d.html" class="icon-btn d-inline-block text-dark text-decoration-none">view projects <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+          </div>
+
+        </div>
+         <div class="col-12 col-md-6">
+          <div class="py-4 p-lg-5 h-100"
+          style="background-color: #F2EFE9;">
+              <i class="fa-solid fa-cubes"></i>
+              <h4>Digital Illustration</h4>
+              <p>Developing unique visual artwork and illustrations through 
+                creativity, colours and digital techniques.</p>
+                <a href="illustration.html" class="icon-btn d-inline-block text-dark text-decoration-none">view projects <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+          </div>
+
+        </div>
+          <div class="col-12 col-md-6">
+          <div class="py-4 p-lg-5 h-100"
+          style="background-color: #F2EFE9;">
+           <i class="fa-solid fa-bezier-curve"></i>
+              <h4>2D Design</h4>
+              <p>Creating visually engaging designs through creative layouts,
+                 typography, colour combinations, branding and digital illustrations..</p>
+                <a href="2d.html" class="icon-btn d-inline-block text-dark text-decoration-none">view projects <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+    </div>
+  
+    
+</section>
+    
+
+
+    <section id="Skills" class="border-top border-editorial">
+  <div class="container">
+    <div class="section-heading py-2">
+      <p class="eyebrow-label mb-2">Expertise</p>
+      <h2 class="display-5 mb-0">Skills & Tools Used</h2>
+    </div>
+
+    <div class="row g-5">
+      <!-- Left Column -->
+      <div class="col-lg-6">
+        <h3 class="fs-6 text-uppercase font-sans fw-semibold text-muted-stone mb-4" style="letter-spacing: 0.16em;">
+          Core Capabilities
+        </h3>
+
+        <div class="border-top border-editorial py-3 d-flex justify-content-between align-items-baseline">
+          <span class="font-serif fs-3">3D Modelling</span>
+          <small class="text-muted-stone">Blender &bull;Autodesk Maya &bull; Zbrush &bull; 3ds Max</small>
+        </div>
+
+          <div class="border-top border-editorial py-3 d-flex justify-content-between align-items-baseline">
+          <span class="font-serif fs-3">3D Printing</span>
+          <small class="text-muted-stone">Bambu Studio&bull; Creality &bull;Print &bull;Cura &bull;PrusaSlicer</small>
+        </div>
+
+        <div class="border-top border-editorial py-3 d-flex justify-content-between align-items-baseline">
+          <span class="font-serif fs-3">2D Illustration</span>
+          <small class="text-muted-stone">Vector &bull; Print &bull; Packaging</small>
+        </div>
+
+        <div class="border-top border-editorial py-3 d-flex justify-content-between align-items-baseline">
+          <span class="font-serif fs-3">3d Animation</span>
+          <small class="text-muted-stone">Blender &bull; Maya &bull; Cinema 4D&bull; Unreal Engine </small>
+        </div>
+
+        
+        <div class="border-top border-bottom border-editorial py-3 d-flex justify-content-between align-items-baseline">
+          <span class="font-serif fs-3">AI Animation</span>
+          <small class="text-muted-stone">Higgsfield AI &bull;Seedance </small>
+        </div>
+
+             <div class="border-top border-bottom border-editorial py-3 d-flex justify-content-between align-items-baseline">
+          <span class="font-serif fs-3">2D Animation</span>
+          <small class="text-muted-stone">Adobe Animate &bull;Toon Boom Harmony&bull;Moho </small>
+        </div>
+      
+      </div>
+        
+
+   
+
+           <!-- Right Column: Software & Tools -->
+      <div class="col-lg-6">
+        <h3 class="fs-6 text-uppercase font-sans fw-semibold text-muted-stone mb-4" style="letter-spacing: 0.16em;">
+          Primary Toolset
+        </h3>
+
+        <div class="p-4 bg-sand rounded-4 border border-editorial d-grid gap-4">
+          <div>
+            <p class="eyebrow-label mb-2" style="font-size: 0.65rem;">3D Modelling &amp; Animation</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Blender</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Autodesk Maya</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">ZBrush</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">3ds Max</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Cinema 4D</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Unreal Engine</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow-label mb-2" style="font-size: 0.65rem;">3D Printing</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Bambu Studio</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Creality Print</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Cura</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">PrusaSlicer</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow-label mb-2" style="font-size: 0.65rem;">2D Illustration</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Adobe Illustrator</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Photoshop</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">ibisPaint X</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Clip Studio Paint</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow-label mb-2" style="font-size: 0.65rem;">2D Animation</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Adobe Animate</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Toon Boom Harmony</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Moho</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="eyebrow-label mb-2" style="font-size: 0.65rem;">AI Animation</p>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Higgsfield AI</span>
+              <span class="badge rounded-pill bg-linen text-dark border border-editorial fw-normal px-3 py-2">Seedance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+     
+
+   
+    
+    
+    <section id="Projects" class="border-top border-editorial">
+    <div class="container">
+      <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-end gap-4 section-heading">
+        <div>
+          <p class="eyebrow-label mb-2">Curated Index </p>
+          <h2 class="display-5 mb-0">Selected 2D, 3D & Motion Works</h2>
+        </div>
+
+        <div id="filterBar" class="d-flex flex-wrap gap-2 py-2">
+          <button data-filter="all" class="btn btn-outline-editorial filter-btn active py-2 px-3">All Work (11)</button>
+          <button data-filter="motion" class="btn btn-outline-editorial filter-btn py-2 px-3">Character & Motion (6)</button>
+        </div>
+      </div>
+
+      <p class="small text-muted-stone mb-4">Flip or tap a card to see its paired artwork.</p>
+      <div id="portfolioGrid" class="row g-4 g-lg-5">
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="artwork">
+          <div class="project-flip-card">
+            <button type="button" class="project-flip-button" data-project-flip aria-label="Flip between Silver Fox Character Reference 2D artwork and STL to 3MF Workflow" aria-pressed="false">
+              <span class="project-flip-inner">
+                <span class="project-flip-face project-flip-front" aria-hidden="false">
+                  <img src="images/silver-fox-character-reference.png" alt="Silver fox character reference with front, side, and back views" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Silver Fox Reference</span>
+                </span>
+                <span class="project-flip-face project-flip-back" aria-hidden="true">
+                  <img src="images/stl-to-3mf-workflow.jpg" alt="3D character models shown in an STL-to-3MF workflow" loading="lazy">
+                  <span class="project-flip-caption">3D &bull; STL to 3MF Workflow</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="artwork">
+          <div class="project-flip-card">
+            <button type="button" class="project-flip-button" data-project-flip aria-label="Flip between Living Dead Girl Badge 2D artwork and Hacku the Hybrid Character Sheet" aria-pressed="false">
+              <span class="project-flip-inner">
+                <span class="project-flip-face project-flip-front" aria-hidden="false">
+                  <img src="images/living-dead-girl-badge.jpg" alt="Living Dead Girl character artwork on a pink badge design" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Living Dead Girl</span>
+                </span>
+                <span class="project-flip-face project-flip-back" aria-hidden="true">
+                  <img src="images/hacku-hybrid-character-sheet.jpg" alt="Hacku the Hybrid character lineup with multiple poses and color details" loading="lazy">
+                  <span class="project-flip-caption">3D &bull; Hacku Character Sheet</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="artwork">
+          <div class="project-flip-card">
+            <button type="button" class="project-flip-button" data-project-flip aria-label="Flip between Punk Bunny Sticker 2D artwork and Up in the Spot 3D character" aria-pressed="false">
+              <span class="project-flip-inner">
+                <span class="project-flip-face project-flip-front" aria-hidden="false">
+                  <img src="images/punk-bunny-sticker.jpg" alt="Punk bunny character sticker with blue hair and a jacket" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Punk Bunny Sticker</span>
+                </span>
+                <span class="project-flip-face project-flip-back" aria-hidden="true">
+                  <img src="images/up-in-the-spot-coloured.jpg" alt="Red cartoon character wearing an Up in the Spot cap and streetwear" loading="lazy">
+                  <span class="project-flip-caption">3D &bull; Up in the Spot</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="artwork">
+          <div class="project-flip-card">
+            <button type="button" class="project-flip-button" data-project-flip aria-label="Flip between Pink Character Poster and Purple Cat Character, both 2D artworks" aria-pressed="false">
+              <span class="project-flip-inner">
+                <span class="project-flip-face project-flip-front" aria-hidden="false">
+                  <img src="images/pink-character-poster.jpg" alt="Pink character poster featuring a white-haired cat character" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Pink Character Poster</span>
+                </span>
+                <span class="project-flip-face project-flip-back" aria-hidden="true">
+                  <img src="images/purple-cat-character.jpg" alt="Purple-haired cat character wearing a dark sweatshirt" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Purple Cat Character</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="artwork">
+          <div class="project-flip-card">
+            <button type="button" class="project-flip-button" data-project-flip aria-label="Flip between Bunny Character and Punk Bunny Sticker Sheet, both 2D artworks" aria-pressed="false">
+              <span class="project-flip-inner">
+                <span class="project-flip-face project-flip-front" aria-hidden="false">
+                  <img src="images/bunny-character.jpg" alt="Simple full-body illustration of a light-brown bunny character" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Bunny Character</span>
+                </span>
+                <span class="project-flip-face project-flip-back" aria-hidden="true">
+                  <img src="images/punk-bunny-sticker-sheet.jpg" alt="Sticker sheet of punk bunny character poses and expressions" loading="lazy">
+                  <span class="project-flip-caption">2D &bull; Punk Bunny Sticker Sheet</span>
+                </span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="motion">
+          <div class="p-3 rounded-4 border border-editorial">
+            <img src="images/bear-character-colour-sheet.jpg" alt="Colored bear character turnaround and expression sheet" style="height:70vh;width:100%;object-fit:cover;">
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="motion">
+          <div class="p-3 rounded-4 border border-editorial">
+            <img src="images/bear-character-line-art.png" alt="Bear character line-art sheet with multiple views and expressions" style="height:70vh;width:100%;object-fit:cover;">
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="motion">
+          <div class="p-3 rounded-4 border border-editorial">
+            <img src="images/hacku-hybrid-character-sketch.jpg" alt="Hacku the Hybrid character design sketch with full-body poses and detail panels" style="height:70vh;width:100%;object-fit:cover;">
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="motion">
+          <div class="p-3 rounded-4 border border-editorial">
+            <video controls playsinline preload="metadata" aria-label="AI-assisted motion video 1" style="width:100%;max-height:70vh;object-fit:contain;background:#181818;">
+              <source src="videos/ai-motion-01.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <p class="small text-muted-stone mt-2 mb-0">AI Motion Video 01</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="motion">
+          <div class="p-3 rounded-4 border border-editorial">
+            <video controls playsinline preload="metadata" aria-label="AI-assisted motion video 2" style="width:100%;max-height:70vh;object-fit:contain;background:#181818;">
+              <source src="videos/ai-motion-02.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <p class="small text-muted-stone mt-2 mb-0">AI Motion Video 02</p>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4 workItem" data-category="motion">
+          <div class="p-3 rounded-4 border border-editorial">
+            <video controls playsinline preload="metadata" aria-label="AI-assisted motion video 3" style="width:100%;max-height:70vh;object-fit:contain;background:#181818;">
+              <source src="videos/ai-motion-03.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+            </video>
+            <p class="small text-muted-stone mt-2 mb-0">AI Motion Video 03</p>
+          </div>
+        </div>
+        </div>
+        <p class="small text-muted-stone mt-3">YouTube channel link coming soon.</p>
+      </div>
+    </div>
+  </section>
+  
+
+    <section id="creative-approach">
+      <div class="container">
+        <h2 class="display-6 text-center section-heading">Our Creative Process</h2>
+        <ol class="row list-unstyled g-4 mb-0">
+          <li class="col-12 col-md-6 col-xl-3">
+            <article class="process-step-card">
+              <span class="process-step-number">01</span>
+              <div>
+                <h3>Research & Discovery</h3>
+                <p>Understanding the project, its purpose and the client's vision.</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-3">
+            <article class="process-step-card">
+              <span class="process-step-number">02</span>
+              <div>
+                <h3>Concept Development</h3>
+                <p>Exploring ideas, sketches, references and possible design directions.</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-3">
+            <article class="process-step-card">
+              <span class="process-step-number">03</span>
+              <div>
+                <h3>Design & Creation</h3>
+                <p>Turning concepts into 2D graphics or detailed 3D models.</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-3">
+            <article class="process-step-card">
+              <span class="process-step-number">04</span>
+              <div>
+                <h3>Refinement & Delivery</h3>
+                <p>Improving details, reviewing the outcome and presenting the final design.</p>
+              </div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+
+
+          <section class="why-us">
+  <div class="container">
+
+    <div class="text-center section-heading">
+      <h2 class="display-6 mb-3" style="font-family: 'Cormorant Garamond', Georgia, serif";>Why Work With Us?</h2>
+      <p>
+        We combine creativity, precision and innovation
+        to bring every design idea to life.
+      </p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <div id="why-card" class="h-100 py-3" style="background-color: #F2EFE9;">
+          <i class="fa-solid fa-lightbulb"></i>
+          <h4>Creative Excellence</h4>
+          <p>We bring fresh ideas and creative thinking to every project.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3">
+       <div id="why-card" class="h-100 py-3" style="background-color: #F2EFE9;">
+          <i class="fa-solid fa-eye"></i>
+          <h4>Attention to Detail</h4>
+          <p>Every element is carefully considered to achieve quality results.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3">
+         <div id="why-card" class="h-100 py-3" style="background-color: #F2EFE9;">
+          <i class="fa-solid fa-award"></i>
+          <h4>Quality Delivery</h4>
+          <p>We aim to deliver professional designs that meet expectations.</p>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 ">
+        <div id="why-card" class="h-100 py-3" style="background-color: #F2EFE9;">
+          <i class="fa-solid fa-handshake"></i>
+          <h4>Client Collaboration</h4>
+          <p>We listen, collaborate and transform your vision into reality.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+      <section id="Contact" style="border-top: 1px solid rgba(24, 24, 24, 0.12);">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+
+      <!-- Left Column Contant -->
+      <div class="col-12 col-lg-5">
+        <p class="text-uppercase mb-2" style="font-size: 0.72rem; letter-spacing: 0.2em; color: #B87A62;">
+          Commissions & Collaborations
+        </p>
+        <h2 class="display-5 section-heading" style="font-family: 'Cormorant Garamond', Georgia, serif;">
+          Let’s shape your next visual story.
+        </h2>
+        <p class="fw-light mb-4" style="color: #6E6A63;">
+          Currently accepting select 2D graphic design, illustration, and 3D modelling commissions. Share a few details about your project and I will respond within 48 hours.
+        </p>
+
+        
+         <div class="pt-3" style="border-top: 1px solid rgba(24, 24, 24, 0.12);">
+          <p class="small mb-1" style="color: #6E6A63;">Email</p>
+          <a href="mailto:eribanicholas01@gmail.com" class="fs-3 text-decoration-none" style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;">
+            eribanicholas01@gmail.com
+          </a>
+        </div>
+
+        <div class="pt-3 mt-1" style="border-top: 1px solid rgba(24, 24, 24, 0.12);">
+          <p class="small mb-1" style="color: #6E6A63;">WhatsApp</p>
+          <a href="https://wa.me/2348130989001" target="_blank" rel="noopener" class="fs-3 text-decoration-none" style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;">
+            Eriba Nicholas
+          </a>
+        </div>
+
+        <div class="pt-3 mt-1" style="border-top: 1px solid rgba(24, 24, 24, 0.12);">
+          <p class="small mb-1" style="color: #6E6A63;">TikTok</p>
+          <a href="https://tiktok.com/@niklauseriba74" target="_blank" rel="noopener" class="fs-3 text-decoration-none" style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;">
+            Nikluas 3D
+          </a>
+        </div>
+
+        <div class="pt-3 mt-1" style="border-top: 1px solid rgba(24, 24, 24, 0.12);">
+          <p class="small mb-1" style="color: #6E6A63;">Facebook</p>
+          <a href="https://www.facebook.com/share/1A3jBbZx38/" target="_blank" rel="noopener" class="fs-3 text-decoration-none" style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;">
+            Eriba Nicholas
+          </a>
+        </div>
+      </div>
+
+      <!-- Right Column: Form Card -->
+      <div class="col-12 col-lg-7">
+        <form id="contactForm" class="p-4 p-lg-5 rounded-4" style="background-color: #F2EFE9; border: 1px solid rgba(24, 24, 24, 0.12);">
+          
+          
+          <div class="row g-3 mb-3">
+            <div class="col-12 col-md-6">
+              <label for="name" class="form-label text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.14em; color: #6E6A63;">
+                Your Name
+              </label>
+              <input 
+                type="text" 
+                id="name" 
+                class="form-control shadow-none" 
+                placeholder="Eriba Nicholas" 
+                required 
+                style="background-color: #FAF9F6; border: 1px solid rgba(24, 24, 24, 0.15); border-radius: 12px; padding: 0.75rem 1rem;"
+              />
+            </div>
+
+            <div class="col-12 col-md-6">
+              <label for="email" class="form-label text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.14em; color: #6E6A63;">
+                Email Address
+              </label>
+              <input 
+                type="email" 
+                id="email" 
+                class="form-control shadow-none" 
+                placeholder="email@email.com" 
+                required 
+                style="background-color: #FAF9F6; border: 1px solid rgba(24, 24, 24, 0.15); border-radius: 12px; padding: 0.75rem 1rem;"
+              />
+            </div>
+          </div>
+
+          <!-- Service Selection Dropdown -->
+          <div class="mb-3">
+            <label for="projectType" class="form-label text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.14em; color: #6E6A63;">
+              Service Needed
+            </label>
+            <select 
+              id="projectType" 
+              class="form-select shadow-none"
+              style="background-color: #FAF9F6; border: 1px solid rgba(24, 24, 24, 0.15); border-radius: 12px; padding: 0.75rem 1rem;"
+            >
+            <option value=""selected disabled>
+                Select a service
+              </option>
+              <option value="3d">3D Modelling & Design</option>
+              <option value="2d">2D Graphic Design & Branding</option>
+              <option value="illustration">Digital Illustration</option>
+              <option value="hybrid">Full 2D / 3D Visual Campaign</option>
+            </select>
+          </div>
+
+          <!-- Project Message -->
+          <div class="mb-4">
+            <label for="projectBrief" class="form-label text-uppercase" style="font-size: 0.7rem; letter-spacing: 0.14em; color: #6E6A63;">
+              Project Details & Timeline
+            </label>
+            <textarea 
+              id="projectBrief" 
+              rows="4" 
+              class="form-control shadow-none" 
+              placeholder="Tell me about your goals, deliverables, and ideal timeline..." 
+              required
+              style="background-color: #FAF9F6; border: 1px solid rgba(24, 24, 24, 0.15); border-radius: 12px; padding: 0.75rem 1rem;"
+            ></textarea>
+          </div>
+
+          <!-- Submit Button & Confirmation Message -->
+          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+            <button 
+              type="submit"
+              id="formButton" 
+              class="btn rounded-pill text-uppercase" 
+              style="background-color: #181818; color: #FAF9F6; font-size: 0.72rem; letter-spacing: 0.16em; padding: 0.85rem 2rem;"
+            >
+              Send Inquiry
+            </button>
+
+            <span id="formSuccessMsg" class="small d-none">
+                Your inquiry is ready! Complete your message on WhatsApp.
+            </span>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <section id="faq" style="border-top: 1px solid rgba(24, 24, 24, 0.12); background-color: #FAF9F6;">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Left Column: FA Intro -->
+      <div class="col-12 col-lg-4">
+        <p class="text-uppercase mb-2" style="font-size: 0.72rem; letter-spacing: 0.2em; color: #B87A62;">
+          FAQ
+        </p>
+        <h2 class="display-5 section-heading" style="font-family: 'Cormorant Garamond', Georgia, serif;">
+          Frequently Asked Questions
+        </h2>
+        <p class="fw-light mb-0" style="color: #6E6A63;">
+          Answers to common questions about commissions, 2D & 3D deliverables, licensing, and project timelines.
+        </p>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-12 col-lg-8">
+        <div class="accordion accordion-flush" id="studioFaqAccordion">
+
+          <!-- Question 1 (Open by default) -->
+          <div class="accordion-item bg-transparent" style="border-bottom: 1px solid rgba(24, 24, 24, 0.12);">
+            <h3 class="accordion-header" id="faqHeadingOne">
+              <button 
+                class="accordion-button shadow-none px-0 py-4 bg-transparent fs-4" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapseOne" 
+                aria-expanded="true" 
+                aria-controls="faqCollapseOne"
+                style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;"
+              >
+                What types of 2D & 3D projects do you take on?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapseOne" 
+              class="accordion-collapse collapse show" 
+              aria-labelledby="faqHeadingOne" 
+              data-bs-parent="#studioFaqAccordion"
+            >
+              <div class="accordion-body px-0 pt-0 pb-4 fw-light" style="color: #6E6A63;">
+                I work across bespoke brand identity, editorial book and packaging illustration, architectural 3D environments, product visualization, and sculptural character art for digital campaigns.
+              </div>
+            </div>
+          </div>
+
+          <!-- Question 2 -->
+          <div class="accordion-item bg-transparent" style="border-bottom: 1px solid rgba(24, 24, 24, 0.12);">
+            <h3 class="accordion-header" id="faqHeadingTwo">
+              <button 
+                class="accordion-button collapsed shadow-none px-0 py-4 bg-transparent fs-4" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapseTwo" 
+                aria-expanded="false" 
+                aria-controls="faqCollapseTwo"
+                style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;"
+              >
+                What is your typical project timeline?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapseTwo" 
+              class="accordion-collapse collapse" 
+              aria-labelledby="faqHeadingTwo" 
+              data-bs-parent="#studioFaqAccordion"
+            >
+              <div class="accordion-body px-0 pt-0 pb-4 fw-light" style="color: #6E6A63;">
+                Standalone 2D illustrations and single 3D renders typically take 1 to 2 weeks. Full brand visual systems or multi-scene 3D campaigns usually span 3 to 6 weeks depending on revisions and render complexity.
+              </div>
+            </div>
+          </div>
+
+          <!-- Question 3 -->
+          <div class="accordion-item bg-transparent" style="border-bottom: 1px solid rgba(24, 24, 24, 0.12);">
+            <h3 class="accordion-header" id="faqHeadingThree">
+              <button 
+                class="accordion-button collapsed shadow-none px-0 py-4 bg-transparent fs-4" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapseThree" 
+                aria-expanded="false" 
+                aria-controls="faqCollapseThree"
+                style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;"
+              >
+                Which source files and formats are included upon delivery?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapseThree" 
+              class="accordion-collapse collapse" 
+              aria-labelledby="faqHeadingThree" 
+              data-bs-parent="#studioFaqAccordion"
+            >
+              <div class="accordion-body px-0 pt-0 pb-4 fw-light" style="color: #6E6A63;">
+                For 2D work, you receive print-ready PDFs, scalable vector files (AI, EPS, SVG), and high-resolution PNG/TIFF exports. For 3D projects, you receive 4K stills (PNG/EXR), looping MP4/ProRes animations, and clean `.blend` or `.fbx` scene files upon request.
+              </div>
+            </div>
+          </div>
+
+          <!-- Question 4 -->
+          <div class="accordion-item bg-transparent" style="border-bottom: 1px solid rgba(24, 24, 24, 0.12);">
+            <h3 class="accordion-header" id="faqHeadingFour">
+              <button 
+                class="accordion-button collapsed shadow-none px-0 py-4 bg-transparent fs-4" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#faqCollapseFour" 
+                aria-expanded="false" 
+                aria-controls="faqCollapseFour"
+                style="font-family: 'Cormorant Garamond', Georgia, serif; color: #181818;"
+              >
+                How do we start a commission and what is the payment structure?
+              </button>
+            </h3>
+            <div 
+              id="faqCollapseFour" 
+              class="accordion-collapse collapse" 
+              aria-labelledby="faqHeadingFour" 
+              data-bs-parent="#studioFaqAccordion"
+            >
+              <div class="accordion-body px-0 pt-0 pb-4 fw-light" style="color: #6E6A63;">
+                Send a short brief through the inquiry form below. Once we align on scope, schedule, and usage rights, a 50% deposit reserves your studio dates, with the remaining 50% due upon final high-resolution delivery.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="social" class="social-section">
+  <div class="container">
+    <div class="social-panel">
+      <div class="row align-items-center g-4 g-xl-5">
+        <div class="col-12 col-lg-4">
+          <p class="eyebrow-label social-eyebrow mb-3">Around the web</p>
+          <h2 class="social-title">Follow the work as it unfolds.</h2>
+          <p class="social-description mb-0">New characters, fresh ideas, and a look behind the scenes.</p>
+        </div>
+        <div class="col-12 col-lg-8">
+          <div class="row g-3">
+            <div class="col-12 col-sm-6 col-xl-3">
+              <a class="social-link" href="https://tiktok.com/@niklauseriba74" target="_blank" rel="noopener noreferrer" aria-label="Visit Eriba Nicholas on TikTok">
+                <span class="social-link-icon"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></span>
+                <span class="social-platform">TikTok</span>
+                <span class="social-handle">Nikluas 3D</span>
+                <span class="social-username">@niklauseriba74</span>
+                <i class="fa-solid fa-arrow-up-right-from-square social-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+              <a class="social-link" href="https://www.facebook.com/share/1A3jBbZx38/" target="_blank" rel="noopener noreferrer" aria-label="Visit Eriba Nicholas on Facebook">
+                <span class="social-link-icon"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></span>
+                <span class="social-platform">Facebook</span>
+                <span class="social-handle">Eriba Nicholas</span>
+                <i class="fa-solid fa-arrow-up-right-from-square social-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+              <a class="social-link" href="https://wa.me/2348130989001" target="_blank" rel="noopener noreferrer" aria-label="Message Eriba Nicholas on WhatsApp">
+                <span class="social-link-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+                <span class="social-platform">WhatsApp</span>
+                <span class="social-handle">Eriba Nicholas</span>
+                <i class="fa-solid fa-arrow-up-right-from-square social-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+            <div class="col-12 col-sm-6 col-xl-3">
+              <a class="social-link" href="https://x.com/Niklaus_Paulie" target="_blank" rel="noopener noreferrer" aria-label="Visit Niklaus Paulie on X">
+                <span class="social-link-icon"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></span>
+                <span class="social-platform">X</span>
+                <span class="social-handle">Niklaus Paulie</span>
+                <span class="social-username">@Niklaus_Paulie</span>
+                <i class="fa-solid fa-arrow-up-right-from-square social-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-copy mb-0">&copy; 2026 <a class="footer-name" href="#Home">Eriba Nicholas</a>. All rights reserved.</p>
+  </div>
+</footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

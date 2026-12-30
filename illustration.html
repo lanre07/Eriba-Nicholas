@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital illustration | Eriba</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar sticky-top navbar-adelina py-3">
+    <div class="container">
+      <a class="navbar-brand font-serif fs-2 fst-italic text-terracotta" href="index.html">Eriba</a>
+      <div class="d-flex flex-wrap gap-3">
+        <a class="nav-link" href="index.html#Services">Back</a>
+        <a class="nav-link" href="2d.html">2D design</a>
+        <a class="nav-link" href="3d.html">3D modelling</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5">
+    <h1 class="display-4">Digital illustration</h1>
+    <p class="text-muted-stone mb-5">Character artwork and portraits.Select a piece to see it in full.</p>
+
+    <div class="gallery">
+
+      <figure class="piece">
+        <button type="button" data-full="images/bear-character-line-art.png" data-title="Bear Character Sheet (Line Art)"><img src="images/bear-character-line-art.png" alt="Bear character turnaround sheet with front, side, and back views plus expression sketches" loading="lazy"></button>
+        <figcaption>Bear Character Sheet (Line Art)</figcaption>
+      </figure>
+      <figure class="piece">
+        <button type="button" data-full="images/hacku-hybrid-character-sketch.jpg" data-title="Hacku the Hybrid Sketch"><img src="images/hacku-hybrid-character-sketch.jpg" alt="Hacku the Hybrid character design sketch with full-body poses and detail panels" loading="lazy"></button>
+        <figcaption>Hacku the Hybrid Sketch</figcaption>
+      </figure>
+    </div>
+
+     <div class="text-center py-5 mt-4 border-top border-editorial">
+      <p class="eyebrow-label mb-2">Have an idea?</p>
+      <h2 class="display-6 mb-4">Let's work together.</h2>
+     <a href="index.html#Contact" class="btn btn-charcoal py-2 px-3">Start a project</a>
+    </div>
+  </main>
+
+  <dialog id="viewer" aria-label="Enlarged artwork">
+    <form method="dialog"><button class="btn btn-charcoal">Close</button></form>
+    <img src="data:," alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
